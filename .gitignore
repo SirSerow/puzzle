@@ -1,0 +1,66 @@
+# Byte-compiled / optimized / compiled files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+.coverage
+.tox/
+.pytest_cache/
+htmlcov/
+.coverage.*
+
+# Virtual environment
+.venv/
+venv/
+env/
+# For Windows
+Scripts/
+# For Linux/macOS
+bin/
+include/
+lib/
+# For Poetry
+.venv
+
+# Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Miscellaneous
+.env
+*.log
+*.sqlite3
+
+# Image files
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Puzzle pieces folder
+puzzle_pieces/
